@@ -226,7 +226,7 @@
               <p class="hero-role">Psiholog Clinician și Psihoterapeut</p>
             </div>
             <div class="hero-actions">
-              <a class="btn" href="#contact">Solicită o programare <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a class="btn" href="#contact">Programează o ședință <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
               <a class="link-arrow" href="#despre">Despre mine <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
             </div>
           </div>
@@ -730,7 +730,7 @@
           <p class="tile-note">Ședințele se desfășoară exclusiv pe bază de programare prealabilă.</p>
           <a class="link-arrow" href="https://www.google.com/maps/search/?api=1&amp;query=Str.+Cri%C8%99anei+13%2C+Sibiu" target="_blank" rel="noopener">Vezi pe hartă <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
         </div>
-        <a class="tile tile--dark tile--link cabinet-cta reveal" style="--delay: .15s" href="#contact"><span class="tile-arrow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span><span class="tile-label">Programare</span><span class="tile-value">Programează o ședință inițială</span></a>
+        <a class="tile tile--dark tile--link cabinet-cta reveal" style="--delay: .15s" href="#contact"><span class="tile-arrow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span><span class="tile-label">Programare</span><span class="tile-value">Programează o ședință</span></a>
         </div>
       </div>
     </section>
@@ -745,8 +745,11 @@
             <p class="lead">Aici vei găsi articole despre relații, gestionarea emoțiilor dificile și moduri prin care ne putem rescrie propria poveste. Te invit să citești, să reflectezi și să iei cu tine ceea ce îți este de folos.</p>
           </div>
         </div>
+        <!-- Până apar primele articole, cardurile de mai jos sunt ascunse (atributul hidden) și se afișează
+             doar nota „în curând”. Când ai articole: completează cardurile, șterge „hidden” și nota. -->
+        <p class="articles-soon reveal">Primele articole vor apărea aici în curând.</p>
         <!-- Articolele: imagine reprezentativă, titlu și primul paragraf. Copiază un <article> pentru fiecare articol nou. -->
-        <div class="articles">
+        <div class="articles" hidden>
           <article class="article-card reveal" style="--delay: 0.00s">
             <div class="photo ">
             <div class="photo-placeholder"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg><span>Imagine articol</span></div>
@@ -834,10 +837,10 @@
               <li><a class="contact-item" href="mailto:petrina.andreicut@gmail.com"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><div><small>E-mail</small><span>petrina.andreicut@<wbr>gmail.com</span></div></a></li>
               <li>
                 <a class="contact-item" href="https://www.google.com/maps/search/?api=1&amp;query=Str.+Cri%C8%99anei+13%2C+Sibiu" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><div><small>Adresa cabinetului</small><span>Str. Crișanei nr. 13, Sibiu</span></div></a>
-                <div class="contact-actions">
-                  <a class="btn btn--ghost btn--sm" href="https://www.google.com/maps/dir/?api=1&amp;destination=Str.+Cri%C8%99anei+13%2C+Sibiu" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 11 19-9-9 19-2-8-8-2z"/></svg>Traseu cu Google Maps<span class="visually-hidden"> (se deschide într-o filă nouă)</span></a>
-                  <a class="btn btn--ghost btn--sm" href="https://waze.com/ul?q=Str.%20Cri%C8%99anei%2013%2C%20Sibiu&amp;navigate=yes" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 11 19-9-9 19-2-8-8-2z"/></svg>Navighează cu Waze<span class="visually-hidden"> (se deschide într-o filă nouă)</span></a>
-                  <a class="btn btn--ghost btn--sm" href="https://maps.apple.com/?daddr=Str.+Cri%C8%99anei+13%2C+Sibiu" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 11 19-9-9 19-2-8-8-2z"/></svg>Apple Maps<span class="visually-hidden"> (se deschide într-o filă nouă)</span></a>
+                <div class="contact-actions contact-actions--map">
+                  <a class="btn btn--ghost btn--sm" href="https://www.google.com/maps/dir/?api=1&amp;destination=Str.+Cri%C8%99anei+13%2C+Sibiu" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 11 19-9-9 19-2-8-8-2z"/></svg><span class="visually-hidden">Traseu cu </span>Google Maps<span class="visually-hidden"> (se deschide într-o filă nouă)</span></a>
+                  <a class="btn btn--ghost btn--sm" href="https://waze.com/ul?q=Str.%20Cri%C8%99anei%2013%2C%20Sibiu&amp;navigate=yes" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 11 19-9-9 19-2-8-8-2z"/></svg><span class="visually-hidden">Traseu cu </span>Waze<span class="visually-hidden"> (se deschide într-o filă nouă)</span></a>
+                  <a class="btn btn--ghost btn--sm" href="https://maps.apple.com/?daddr=Str.+Cri%C8%99anei+13%2C+Sibiu" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 11 19-9-9 19-2-8-8-2z"/></svg><span class="visually-hidden">Traseu cu </span>Apple Maps<span class="visually-hidden"> (se deschide într-o filă nouă)</span></a>
                 </div>
               </li>
             </ul>

@@ -1736,6 +1736,14 @@ html:not(.js) .tabs-list { display: none; }
 
 /* ---------- Resurse ---------- */
 
+.articles[hidden] { display: none; }
+.articles-soon {
+  margin: 0;
+  padding: 1.1rem 1.35rem;
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--radius);
+  color: var(--ink-mute);
+}
 .articles {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2250,4 +2258,29 @@ html:not(.js) .to-top { display: none; }
   .site-footer .footer-grid > :last-child { display: none !important; }
   body { background: #fff; }
   .js .reveal { opacity: 1; transform: none; }
+}
+
+/* Pe telefon, butoanele de traseu stau pe un singur rând: trei butoane egale, iconița deasupra textului */
+@media (max-width: 640px) {
+  .contact-actions--map {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding-left: 0;
+  }
+  .contact-actions--map .btn {
+    flex-direction: column;
+    gap: 0.3rem;
+    min-height: 3.6rem;
+    padding: 0.55rem 0.4rem;
+    border-radius: var(--radius);
+    font-size: 0.8rem;
+    line-height: 1.2;
+    text-align: center;
+    white-space: normal;
+  }
+}
+
+/* Pe telefon, antetul arată deja „Cabinet individual de psihologie”: nu îl repetăm în prima secțiune */
+@media (max-width: 640px) {
+  .hero .eyebrow { display: none; }
 }
